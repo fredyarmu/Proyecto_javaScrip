@@ -1,0 +1,10 @@
+body.product {
+    background-color: #aecae7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh; /* 🔥 clave */
+}
+
+
+
